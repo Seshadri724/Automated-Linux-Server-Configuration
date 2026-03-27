@@ -1,0 +1,12 @@
+---
+- name: Provision Ubuntu Server
+  hosts: all
+  become: yes
+  vars:
+    deploy_user: deploy
+    ssh_port: 22
+
+  roles:
+    - common
+    - user_config
+    - security

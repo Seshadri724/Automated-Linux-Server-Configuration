@@ -1,0 +1,6 @@
+---
+- name: Roles restart handlers
+  listen: "restart ssh"
+  service:
+    name: ssh
+    state: restarted
